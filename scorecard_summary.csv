@@ -1,0 +1,4 @@
+RiskTier,TotalApplicants,ActualDefaultRate,AvgDefaultProbability
+High Risk,3470,0.318,0.847
+Low Risk,19759,0.016,0.17
+Medium Risk,6771,0.08,0.533
